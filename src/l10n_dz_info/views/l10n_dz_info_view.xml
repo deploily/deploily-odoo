@@ -13,14 +13,14 @@
                     placeholder="Commune..."
                     options="{'no_create': True}" />
             </xpath>
-            <!-- 
+            
             <xpath expr="//field[@name='company_registry']" position="after">
                 <field name="rc"/>
                 <field name="nif"/>
                 <field name="nis"/>
                 <field name="ai"/>
             </xpath> 
-            -->
+           
         </field>
     </record>
 
