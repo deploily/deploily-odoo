@@ -128,10 +128,10 @@ class PaymentTransactionCibIPay(models.Model):
         result = cibepay.get_payment_status(satim_order_id)
         order_id = result["orderId"]
         self._cr.execute(
-            """
+            r"""
             SELECT CAST(SUBSTRING(reference FROM '-\d+$') AS INTEGER) AS suffix
             FROM payment_transaction WHERE reference LIKE %s ORDER BY suffix
-        """,
+            """,
             [order_id + "-%"],
         )
         reference = result["orderId"]
